@@ -1,0 +1,88 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Chen, Zemeng": {},
+    "Gao, Chenyang": {},
+    "Li, Ting": {
+      "orcid": "0000-0001-5145-3024"
+    },
+    "Ji, Xiang": {},
+    "Liu, Shuyu": {},
+    "Xiao, Ming": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.24032265.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.c.6623431.v1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-023-02524-1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001478",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001478",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "award_number": "81971660"
+    }
+  ],
+  "title": "Open access dataset integrating EEG and fNIRS during Stroop tasks",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "213 MB (22 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains fNIRS recordings from 21 healthy adults performing a Chinese colour-word matching Stroop task. The original release recorded 34-channel EEG and 20-channel fNIRS simultaneously over the whole brain. This copy is a BIDS-NIRS (SNIRF) conversion of the fNIRS recordings only. The multimodal EEG/fNIRS source archive remains available on Figshare.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 100 Hz with 20 channels at 785 and 850 nm using a self-developed optical fibre fNIRS imaging instrument, during a Chinese colour-word match Stroop task. The original release also included 34-channel EEG sampled at 1000 Hz. The raw signal tables were converted to SNIRF without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Stroop task"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "cognitive control"
+    },
+    {
+      "term": "multimodal neuroimaging"
+    }
+  ],
+  "source_hash": "52ca070fd213ab1d05bd10d5e34c6a05e2937e166aa84c296fc8dd4787ce10ba"
+}
