@@ -1,0 +1,12 @@
+{
+  "TaskName": "stroop",
+  "SamplingFrequency": 100.0,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 20,
+  "NIRSDetectorOptodeCount": 20,
+  "RecordingDuration": 237.57,
+  "RecordingType": "continuous",
+  "Manufacturer": "self-developed (laboratory-built) system, Institute of Biomedical Engineering, CAMS & PUMC",
+  "ManufacturersModelName": "self-developed optical fibre fNIRS brain function imaging instrument",
+  "CapManufacturer": "Neuroscan"
+}

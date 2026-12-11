@@ -1,0 +1,43 @@
+{
+  "Name": "Open access dataset integrating EEG and fNIRS during Stroop tasks",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Chen, Zemeng",
+    "Gao, Chenyang",
+    "Li, Ting",
+    "Ji, Xiang",
+    "Liu, Shuyu",
+    "Xiao, Ming"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.24032265.v1",
+    "https://doi.org/10.6084/m9.figshare.c.6623431.v1",
+    "https://springernature.figshare.com/collections/Open_access_dataset_integrating_EEG_and_fNIRS_during_Stroop_tasks/6623431",
+    "https://doi.org/10.1038/s41597-023-02524-1"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "e566979124",
+      "CodeURL": "https://github.com/nemarDatasets/nm000802/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://springernature.figshare.com/articles/dataset/Open_access_dataset_integrating_EEG_and_fNIRS_during_Stroop_tasks/24032265",
+      "DOI": "10.6084/m9.figshare.24032265.v1",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41597-023-02524-1).",
+  "EthicsApprovals": [
+    "were approved by the Clinical Research Ethics Committee of the First Affiliated Hospital, College of Medicine, Zhejiang University (IIT20210036C-R1)"
+  ],
+  "Funding": [
+    "National Natural Science Foundation of China, 81971660"
+  ],
+  "Version": "1.0.0"
+}
