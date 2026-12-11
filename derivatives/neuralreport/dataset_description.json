@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: Open access dataset integrating EEG and fNIRS during Stroop tasks",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative"
+}

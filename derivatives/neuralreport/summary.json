@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "Open access dataset integrating EEG and fNIRS during Stroop tasks",
+  "modality": "nirs",
+  "n_subjects": 21,
+  "n_recordings": 21,
+  "recording_hours": 1.869161
+}
