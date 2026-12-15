@@ -33,9 +33,9 @@ Chen, Zemeng, Gao, Chenyang, Li, Ting, Ji, Xiang, Liu, Shuyu, Xiao, Ming. "Open 
 - Ethics approvals recorded in dataset_description.json: were approved by the Clinical Research Ethics Committee of the First Affiliated Hospital, College of Medicine, Zhejiang University (IIT20210036C-R1).
 
 
-## At a glance
+## At a glance (verified file counts)
 
-- 21 participant(s); 21 SNIRF recording(s); task(s): stroop; device (sidecar): self-developed (laboratory-built) system, Institute of Biomedical Engineering, CAMS & PUMC self-developed optical fibre fNIRS brain function imaging instrument; sampling 100.0 Hz (conversion is preserving BIDS structure; details in Conversion below).
+- 21 participant(s), 0 session(s), 21 recording(s) (.snirf), 40 channels.
 
 ## Contents of this copy
 
