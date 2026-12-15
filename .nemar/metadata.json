@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open access dataset integrating EEG and fNIRS during Stroop tasks",
-  "description": "This dataset contains fNIRS recordings (20 channels, 100 Hz) from 21 healthy adults performing a Chinese colour-word matching Stroop task. The recordings were acquired simultaneously with 34-channel EEG in the original release. This copy is a BIDS-NIRS (SNIRF) conversion of the fNIRS portion only, while the full multimodal EEG/fNIRS archive remains at Figshare.",
-  "methods_description": "Whole-brain 34-channel EEG (1000 Hz) and 20-channel fNIRS (100 Hz, 785 and 850 nm) were recorded simultaneously while 21 healthy volunteers aged 20-30 years performed a Chinese colour-word match Stroop task. The fNIRS signal tables were converted to SNIRF 1.1 as continuous-wave amplitude channels without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings from 21 healthy adults (aged 20-30) performing a Chinese colour-word matching Stroop task. It is a BIDS-NIRS (SNIRF) conversion of the fNIRS portion of a public release that originally recorded 34-channel EEG and 20-channel fNIRS simultaneously. The full multimodal source archive remains available at Figshare.",
+  "methods_description": "Twenty-channel continuous-wave fNIRS was recorded at 100 Hz with wavelengths of 785 and 850 nm while participants performed a Chinese colour-word match Stroop task. The original release also included 34-channel EEG sampled at 1000 Hz. Raw signal tables were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,15 +27,17 @@
       "term": "Stroop task"
     },
     {
-      "term": "multimodal neuroimaging"
-    },
-    {
-      "term": "cognitive control"
+      "term": "Stroop Test",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D057190"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "multimodal neuroimaging"
     }
   ],
   "related_identifiers": [
@@ -87,5 +89,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c12266b5126d223b11a00db434f83311d8c662953381aca4080fccf105483986"
+  "source_hash": "8911c4bea419ce39417cfbc0e6c2822f95979b6b31b2c3baa9673e5ab9915015"
 }
