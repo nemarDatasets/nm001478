@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open access dataset integrating EEG and fNIRS during Stroop tasks",
-  "description": "This dataset contains fNIRS recordings from 21 healthy adults performing a Chinese colour-word matching Stroop task. It is a BIDS-NIRS (SNIRF) conversion of the fNIRS part of a public release that originally combined 34-channel EEG and 20-channel fNIRS. The multimodal EEG/fNIRS source archive remains available at Figshare.",
-  "methods_description": "Twenty-channel fNIRS was recorded at 100 Hz at 785 nm and 850 nm with a laboratory-built optical fibre fNIRS system while participants performed a Chinese colour-word matching Stroop task. The original release also included simultaneous 34-channel EEG sampled at 1000 Hz. Raw light-intensity tables were converted to SNIRF as continuous-wave amplitude channels without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings (20 channels, 100 Hz) from 21 healthy adults performing a Chinese colour-word matching Stroop task. The recordings were acquired simultaneously with 34-channel EEG in the original release. This copy is a BIDS-NIRS (SNIRF) conversion of the fNIRS portion only, while the full multimodal EEG/fNIRS archive remains at Figshare.",
+  "methods_description": "Whole-brain 34-channel EEG (1000 Hz) and 20-channel fNIRS (100 Hz, 785 and 850 nm) were recorded simultaneously while 21 healthy volunteers aged 20-30 years performed a Chinese colour-word match Stroop task. The fNIRS signal tables were converted to SNIRF 1.1 as continuous-wave amplitude channels without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,15 +27,15 @@
       "term": "Stroop task"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "multimodal neuroimaging"
     },
     {
       "term": "cognitive control"
     },
     {
-      "term": "multimodal neuroimaging"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -84,7 +84,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "52ca070fd213ab1d05bd10d5e34c6a05e2937e166aa84c296fc8dd4787ce10ba"
+  "source_hash": "c12266b5126d223b11a00db434f83311d8c662953381aca4080fccf105483986"
 }
