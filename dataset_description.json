@@ -34,10 +34,10 @@
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41597-023-02524-1).",
   "EthicsApprovals": [
-    "were approved by the Clinical Research Ethics Committee of the First Affiliated Hospital, College of Medicine, Zhejiang University (IIT20210036C-R1)"
+    "The study was approved by the Clinical Research Ethics Committee of the First Affiliated Hospital, College of Medicine, Zhejiang University (IIT20210036C-R1)."
   ],
   "Funding": [
     "National Natural Science Foundation of China, 81971660"
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }

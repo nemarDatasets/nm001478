@@ -1,3 +1,6 @@
+1.0.2 2026-12-15
+  - Remove unbundled code/ and MATCH.md references and expand EthicsApprovals to full approval sentence.
+
 1.0.1 2026-12-15
   - Reconcile README counts with committed BIDS tree (21 participants, 21 .snirf recordings, 40 channels).
 
