@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open access dataset integrating EEG and fNIRS during Stroop tasks",
-  "description": "This dataset contains fNIRS recordings from 21 healthy adults performing a Chinese colour-word matching Stroop task. The original release recorded 34-channel EEG and 20-channel fNIRS simultaneously, covering the whole brain. This BIDS-NIRS copy holds only the fNIRS recordings, converted to SNIRF, while the full multimodal archive stays at Figshare.",
-  "methods_description": "Whole-brain fNIRS with 20 channels at 785 and 850 nm, sampled at 100 Hz, was recorded alongside 34-channel EEG sampled at 1000 Hz during a Chinese colour-word match Stroop task. The release's signal tables were converted to SNIRF 1.1 as continuous-wave amplitude channels without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings acquired simultaneously with EEG from 21 healthy adults performing a Chinese colour-word matching Stroop task. The deposit is a BIDS-NIRS (SNIRF) conversion of the public figshare release and includes the 20-channel, 100 Hz fNIRS recordings. The original release combines 34-channel EEG with fNIRS to support multimodal analysis of cognitive control.",
+  "methods_description": "Whole-brain 34-channel EEG (1000 Hz) and 20-channel fNIRS (100 Hz, 785 and 850 nm wavelengths) were recorded simultaneously in 21 healthy volunteers during a Chinese colour-word matching Stroop task. The fNIRS tables were converted to SNIRF 1.1 continuous-wave amplitude channels without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,7 @@
       "term": "multimodal neuroimaging"
     },
     {
-      "term": "executive function"
+      "term": "cognitive control"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -87,5 +87,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3cc1408b6834ab7a39fbdf57a7b3947da978dd12b362e1b8c8dda5bc15c771e8"
+  "source_hash": "92a5d2b9146f9e131af0726dac59ee9089d032ad585a8084ad0a92fbd7cb0c22"
 }
