@@ -1,3 +1,6 @@
+1.0.3 2026-12-16
+  - Remove private GeneratedBy[0].CodeURL from dataset_description.json.
+
 1.0.2 2026-12-15
   - Remove unbundled code/ and MATCH.md references and expand EthicsApprovals to full approval sentence.
 

@@ -21,7 +21,6 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "e566979124",
-      "CodeURL": "https://github.com/nemarDatasets/nm000802/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
@@ -39,5 +38,5 @@
   "Funding": [
     "National Natural Science Foundation of China, 81971660"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
